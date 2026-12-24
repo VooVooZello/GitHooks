@@ -9,7 +9,22 @@ public class Arguments
 {
     public Arguments(string[] args)
     {
-        var parser = new CommandLineParser.CommandLineParser();
+        if (args.Contains("-h") || args.Contains("--help"))
+        {
+            if (args.Length > 1)
+            {
+                ThrowWithHelp("The 'Help' flag cannot be combined with other arguments.");
+            }
+
+            Action = Actions.Help;
+            Console.WriteLine(HelpMessageEn());
+            return;
+        }
+
+        var parser = new CommandLineParser.CommandLineParser
+        {
+            ShowUsageOnEmptyCommandline = false
+        };
         parser.ExtractArgumentAttributes(this);
 
         try
@@ -19,14 +34,6 @@ public class Arguments
         catch (Exception ex)
         {
             ThrowWithHelp(ex.Message);
-        }
-
-        if (Help)
-        {
-            EnsureSingleFlag(nameof(Help));
-            Action = Actions.Help;
-            Console.WriteLine(HelpMessageEn());
-            return;
         }
 
         if (HelpRu)
