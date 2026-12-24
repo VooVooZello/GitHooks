@@ -8,25 +8,48 @@ using GitHooks;
 
 Console.OutputEncoding = System.Text.Encoding.UTF8;
 
-App.Version();
-
 if (args.Length != 0)
 {
     var arguments = new Arguments(args);
 
-    if (arguments.Descriptions)
+    switch (arguments.Action)
     {
-        AllHooksDescriptions();
-        return 0;
+        case Arguments.Actions.Help:
+        case Arguments.Actions.HelpRu:
+        {
+            return 0;
+        }
+        case Arguments.Actions.Descriptions:
+        {
+            AllHooksDescriptions();
+            return 0;
+        }
+        case Arguments.Actions.ShowConfig:
+        {
+            Configuration.Read();
+            Configuration.Print();
+            return 0;
+        }
+        case Arguments.Actions.Version:
+        {
+            App.Version();
+            return 0;
+        }
+        case Arguments.Actions.Add:
+        case Arguments.Actions.Remove:
+        {
+            Console.WriteLine("Edit config");
+            Configuration.Edit(arguments.Item, arguments.Action);
+            return 0;
+        }
+        default:
+        {
+            throw new ArgumentOutOfRangeException(nameof(arguments.Action), arguments.Action, "Action is not supported");
+        }
     }
-
-    Console.WriteLine("Edit config");
-
-    Configuration.Edit(arguments.Item, arguments.Action);
-
-    return 0;
 }
 
+App.Version();
 App.Info();
 
 #if DEBUG

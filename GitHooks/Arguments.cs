@@ -58,6 +58,13 @@ public class Arguments
             return;
         }
 
+        if (Version)
+        {
+            EnsureSingleFlag(nameof(Version));
+            Action = Actions.Version;
+            return;
+        }
+
         CheckItemValid();
 
         Action = Remove ? Actions.Remove : Actions.Add;
@@ -206,6 +213,9 @@ public class Arguments
     [SwitchArgument('c', "config", false)]
     public bool ShowConfig { get; set; }
 
+    [SwitchArgument('v', "version", false)]
+    public bool Version { get; set; }
+
     [SwitchArgument('h', "help", false)]
     public bool Help { get; set; }
 
@@ -235,6 +245,7 @@ public class Arguments
         Help,
         HelpRu,
         Descriptions,
-        ShowConfig
+        ShowConfig,
+        Version
     }
 }
