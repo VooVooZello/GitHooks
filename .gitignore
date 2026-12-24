@@ -1,0 +1,57 @@
+# Build artifacts
+[Bb]in/
+[Oo]bj/
+
+# MSBuild temporary files
+*.metaproj
+*.tmp
+
+# Generated version info
+VersionInfo.cs
+
+# Visual Studio user-specific files
+*.user
+*.suo
+*.Cache
+*.docstates
+
+# Visual Studio workspace
+.vs/
+
+# JetBrains Rider
+.idea/
+
+# NuGet packages and specs
+*.nupkg
+[Pp]ackages/
+
+# Logs and diagnostics
+Log/
+Logs/
+Serilog/
+[Ll]og*.txt
+*.log
+
+# Web app data, temp and generated content
+[Tt]emp/
+[Ff]iles/
+
+# Local secret configs
+Configs/*.yaml
+*.env
+
+# Merge / patch leftovers
+*.orig
+*.rej
+
+# Node / frontend tooling
+node_modules/
+
+# App section
+UsersGuide.docx
+
+# Backup
+*.rdl
+
+# Keep .editorconfig tracked (if globally ignored)
+!.editorconfig
