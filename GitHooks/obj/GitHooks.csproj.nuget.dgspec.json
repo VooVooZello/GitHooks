@@ -1,0 +1,80 @@
+{
+  "format": 1,
+  "restore": {
+    "E:\\GitHub\\GitHooks\\GitHooks\\GitHooks.csproj": {}
+  },
+  "projects": {
+    "E:\\GitHub\\GitHooks\\GitHooks\\GitHooks.csproj": {
+      "version": "1.0.36",
+      "restore": {
+        "projectUniqueName": "E:\\GitHub\\GitHooks\\GitHooks\\GitHooks.csproj",
+        "projectName": "GitHooks",
+        "projectPath": "E:\\GitHub\\GitHooks\\GitHooks\\GitHooks.csproj",
+        "packagesPath": "C:\\Users\\Ant\\.nuget\\packages\\",
+        "outputPath": "E:\\GitHub\\GitHooks\\GitHooks\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\Ant\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "framework": "net8.0",
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "framework": "net8.0",
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Atlassian.SDK": {
+              "target": "Package",
+              "version": "[12.1.1, )"
+            },
+            "CommandLineArgumentsParser": {
+              "target": "Package",
+              "version": "[3.0.23, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.428/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

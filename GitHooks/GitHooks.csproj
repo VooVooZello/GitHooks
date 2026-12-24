@@ -1,0 +1,49 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <Version>1.0.36</Version>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Update="HookConfigs.cs">
+      <DependentUpon>HookPreBase.cs</DependentUpon>
+    </Compile>
+    <Compile Update="HookAssignee.cs">
+      <DependentUpon>HookPostBase.cs</DependentUpon>
+    </Compile>
+    <Compile Update="HookReview.cs">
+      <DependentUpon>HookPreBase.cs</DependentUpon>
+    </Compile>
+    <Compile Update="HookDescription.cs">
+      <DependentUpon>HookPreBase.cs</DependentUpon>
+    </Compile>
+    <Compile Update="HookWork.cs">
+      <DependentUpon>HookPreBase.cs</DependentUpon>
+    </Compile>
+    <Compile Update="HookPreBase.cs">
+      <DependentUpon>HookBase.cs</DependentUpon>
+    </Compile>
+    <Compile Update="HookPostBase.cs">
+      <DependentUpon>HookBase.cs</DependentUpon>
+    </Compile>
+    <Compile Update="HookStatus.cs">
+      <DependentUpon>HookPostBase.cs</DependentUpon>
+    </Compile>
+    <Compile Update="HookAuthor.cs">
+      <DependentUpon>HookPreBase.cs</DependentUpon>
+    </Compile>
+    <Compile Update="HookIdentity.cs">
+      <DependentUpon>HookPreBase.cs</DependentUpon>
+    </Compile>
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Atlassian.SDK" Version="12.1.1" />
+    <PackageReference Include="CommandLineArgumentsParser" Version="3.0.23" />
+  </ItemGroup>
+
+</Project>
