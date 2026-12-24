@@ -1,0 +1,76 @@
+{
+  "profiles": {
+    "01. Run Hooks: pre-receive (no args)": {
+      "commandName": "Project",
+      "environmentVariables": {
+        "GITEA_REPO_NAME": "Repo1",
+        "GITEA_REPO_USER_NAME": "oris",
+        "GITEA_PUSHER_NAME": "razrab",
+        "GITEA_PUSHER_EMAIL": "razrab@sdk.lan",
+        "GITEA_HOOK_TYPE": "pre-receive"
+      }
+    },
+    "02. Run Hooks: post-receive (no args)": {
+      "commandName": "Project",
+      "environmentVariables": {
+        "GITEA_REPO_NAME": "Repo1",
+        "GITEA_REPO_USER_NAME": "oris",
+        "GITEA_PUSHER_NAME": "razrab",
+        "GITEA_PUSHER_EMAIL": "razrab@sdk.lan",
+        "GITEA_HOOK_TYPE": "post-receive"
+      }
+    },
+    "03. Help (EN)": {
+      "commandName": "Project",
+      "commandLineArgs": "-h"
+    },
+    "04. Help (RU)": {
+      "commandName": "Project",
+      "commandLineArgs": "-u"
+    },
+    "05. Descriptions": {
+      "commandName": "Project",
+      "commandLineArgs": "-d"
+    },
+    "06. Show Config": {
+      "commandName": "Project",
+      "commandLineArgs": "-c"
+    },
+    "07. Add: Repo-Test:Hook1": {
+      "commandName": "Project",
+      "commandLineArgs": "-i Repo-Test:Hook1"
+    },
+    "08. Add: Repo-Test:Hook1,Hook2,Hook3": {
+      "commandName": "Project",
+      "commandLineArgs": "--item Repo-Test:Hook1,Hook2,Hook3"
+    },
+    "09. Add Global Repo: Repo-Test:": {
+      "commandName": "Project",
+      "commandLineArgs": "-i Repo-Test:"
+    },
+    "10. Add Global Hooks: :HookGlobal1,HookGlobal2": {
+      "commandName": "Project",
+      "commandLineArgs": "-i :HookGlobal1,HookGlobal2"
+    },
+    "11. Remove: Repo-Test:Hook2": {
+      "commandName": "Project",
+      "commandLineArgs": "-i Repo-Test:Hook2 -r"
+    },
+    "12. Remove Global Repo: Repo-Test:": {
+      "commandName": "Project",
+      "commandLineArgs": "-i Repo-Test: -r"
+    },
+    "13. Remove Global Hook: :HookGlobal1": {
+      "commandName": "Project",
+      "commandLineArgs": "-i :HookGlobal1 -r"
+    },
+    "14. Invalid: Help + Remove (Error)": {
+      "commandName": "Project",
+      "commandLineArgs": "-h -r"
+    },
+    "15. Invalid: Empty Pattern : (Error)": {
+      "commandName": "Project",
+      "commandLineArgs": "-i :"
+    }
+  }
+}
